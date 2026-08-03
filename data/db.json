@@ -1,0 +1,53 @@
+{
+  "orders": [
+    {
+      "name": "ппп",
+      "phone": "79999999999",
+      "email": "k@j.h",
+      "address": "ggg",
+      "comment": "ggg",
+      "items": [
+        {
+          "id": "1",
+          "name": "Кресло Luno",
+          "price": 189000,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1567538096630-e0c55bd6374c?w=800&q=80"
+        }
+      ],
+      "total": 189000,
+      "id": "1785680947430",
+      "status": "new",
+      "createdAt": "2026-08-02T14:29:07.430Z"
+    },
+    {
+      "name": "хуесос",
+      "phone": "9999999999",
+      "email": "d@g.f",
+      "address": "c",
+      "comment": "c",
+      "items": [
+        {
+          "id": "2",
+          "name": "Диван Forma",
+          "price": 349000,
+          "quantity": 1,
+          "image": "https://images.unsplash.com/photo-1550254478-ead40cc54b8a?w=800&q=80"
+        }
+      ],
+      "total": 349000,
+      "id": "1785767084893",
+      "status": "new",
+      "createdAt": "2026-08-03T14:24:44.893Z"
+    }
+  ],
+  "contacts": [
+    {
+      "name": "л",
+      "email": "k@h.j",
+      "message": "h",
+      "id": "1785679527671",
+      "createdAt": "2026-08-02T14:05:27.671Z"
+    }
+  ]
+}
